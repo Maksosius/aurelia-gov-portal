@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.agents/
+.pnpm-store/
+.codex/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+.DS_Store
+*.local
+uploads/
+tmp/
